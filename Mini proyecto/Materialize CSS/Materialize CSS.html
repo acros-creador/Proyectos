@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mini-proyecto web desarrollado con Materialize CSS">
+  <title>Mini-Proyecto Materialize CSS</title>
+  
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+ 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <style>
+    
+    body {
+      display: flex;
+      min-height: 100vh;
+      flex-direction: column;
+      background-color: #f5f5f5;
+    }
+    main {
+      flex: 1 0 auto;
+    }
+  </style>
+</head>
+<body>
+
+ 
+  <header>
+    <nav class="teal darken-2">
+      <div class="nav-wrapper container">
+        <a href="#" class="brand-logo"><i class="material-icons left">layers</i>MaterialWeb</a>
+        <ul id="nav-mobile" class="right hide-on-med-and-down">
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#">Componentes</a></li>
+          <li><a href="#">Acerca de</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  
+  <main class="container">
+    <div class="section center-align">
+      <h3 class="teal-text text-darken-3">Interfaz con Materialize CSS</h3>
+      <p class="grey-text text-darken-1">Basado en las guías de diseño Material Design con profundidad, movimiento y respuesta táctil.</p>
+      <a class="waves-effect waves-light btn-large teal darken-1"><i class="material-icons left">play_arrow</i>Iniciar Demo</a>
+      <a class="waves-effect waves-teal btn-flat">Leer Más</a>
+    </div>
+
+    <section class="row">
+      
+      <div class="col s12 m4">
+        <div class="card hoverable">
+          <div class="card-content">
+            <span class="card-title teal-text text-darken-2">
+              <i class="material-icons left">style</i>Material Design
+            </span>
+            <p>Jerarquía visual clara mediante sombras, superficies definidas y colores vibrantes estandarizados.</p>
+          </div>
+          <div class="card-action">
+            <a class="waves-effect waves-light btn teal btn-small">Explorar</a>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="col s12 m4">
+        <div class="card hoverable">
+          <div class="card-content">
+            <span class="card-title indigo-text text-darken-2">
+              <i class="material-icons left">touch_app</i>Efecto Waves
+            </span>
+            <p>Retroalimentación visual inmediata al hacer clic o tocar botones y enlaces interactivos en pantalla.</p>
+          </div>
+          <div class="card-action">
+            <a class="waves-effect waves-light btn indigo btn-small">Probar Clic</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjeta 3 -->
+      <div class="col s12 m4">
+        <div class="card hoverable">
+          <div class="card-content">
+            <span class="card-title deep-orange-text text-darken-2">
+              <i class="material-icons left">devices</i>Rejilla Móvil
+            </span>
+            <p>Sistema de 12 columnas con clases intuitivas (<code class="grey lighten-3">s12 m4</code>) orientado a dispositivos móviles.</p>
+          </div>
+          <div class="card-action">
+            <a class="waves-effect waves-light btn deep-orange btn-small">Ver Grid</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer class="page-footer teal darken-3">
+    <div class="footer-copyright">
+      <div class="container center-align">
+        Diseño de Portales Web &copy; 2026 - Implementado con Materialize CSS
+      </div>
+    </div>
+  </footer>
+
+ 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+</body>
+</html>
