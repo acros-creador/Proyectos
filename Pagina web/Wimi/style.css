@@ -1,0 +1,170 @@
+           * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Arial, sans-serif;
+            }
+
+            body {
+                align-items: center;
+                text-align: center;
+                background-color: #f4f4f9;
+            }
+
+            .panel-flotante {
+                position: fixed;
+                top: 20px;
+                left: 20px;
+                z-index: 1000;
+                display: flex;
+                gap: 20px;
+                background-color: black;
+                border: 2px solid #3b82f6;
+                border-radius: 10px;
+                padding: 12px 20px;
+                box-shadow: 0px 4px 8px rgba(0,0,0,0.4);
+                align-items: center;
+            }
+
+            .btn-abrir-menu {
+                position: fixed;
+                top: 20px;
+                left: 20px;
+                z-index: 999;
+                background-color: black;
+                color: white;
+                border: 2px solid #3b82f6;
+                padding: 10px 15px;
+                border-radius: 8px;
+                cursor: pointer;
+                font-weight: bold;
+                display: none;
+            }
+
+            .btn-abrir-menu:hover {
+                background-color: #1e3a8a;
+            }
+
+            .btn-cerrar {
+                background: none;
+                border: none;
+                color: #ef4444;
+                font-size: 1.2rem;
+                font-weight: bold;
+                cursor: pointer;
+                margin-left: 5px;
+            }
+
+            .caja-interna {
+                text-align: center;
+            }
+
+            .caja-interna h3 {
+                color: white;
+                margin-bottom: 5px;
+                font-size: 0.85rem;
+            }
+
+            .btn-imagen-logo {
+                display: block;
+                width: 35px;
+                height: 35px;
+                border-radius: 50%;
+                overflow: hidden;
+                border: 2px solid white;
+            }
+
+            .btn-imagen-logo img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            .caja-reloj {
+                text-align: center;
+                background-color: #1e293b;
+                border: 1px solid #475569;
+                border-radius: 5px;
+                padding: 6px 10px;
+            }
+
+            .caja-reloj span {
+                font-size: 0.95rem;
+                font-weight: bold;
+                color: #38bdf8;
+            }
+
+            .caja-interna select, .btn-inicio, .btn-contacto {
+                display: block;
+                width: 100%;
+                padding: 6px 12px;
+                border: 1px solid #cbd5e1;
+                border-radius: 5px;
+                font-size: 0.9rem;
+                background-color: #f8fafc;
+                color: #1e3a8a;
+                font-weight: bold;
+                text-decoration: none;
+                cursor: pointer;
+                box-sizing: border-box;
+                text-align: center;
+            }
+
+            .btn-inicio:hover, .btn-contacto:hover {
+                background-color: #1e3a8a;
+                color: white;
+            }
+
+            .loo {
+                width: 90px;
+                height: 90px;
+                object-fit: cover;
+                border-radius: 8px;
+                margin: 10px 15px;
+                vertical-align: middle;
+                box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.15);
+            }
+
+            table {
+                border: solid 1px rgb(163, 153, 153);
+                background-color: white;
+                margin: 10px;
+                border-radius: 8px;
+                overflow: hidden;
+                padding: 7px;
+            }
+
+            caption {
+                border: solid 1px rgb(163, 153, 153);
+                padding: 10px;
+            }
+
+            main img {
+                width: 150px;
+                height: 150px;
+                object-fit: cover;
+            }
+
+            main {
+                display: inline-flex;
+                gap: 25px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            html {
+    scroll-behavior: smooth;
+}
+
+table {
+    scroll-margin-top: 150px;
+}
+td ,tr{
+    margin: 5px;
+}
+caption{
+    color: white;
+    background-color: #1e3a8a;
+}
+.foto{
+    margin: 0px;
+}

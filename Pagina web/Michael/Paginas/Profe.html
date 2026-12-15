@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Profesores</title>
+    <link rel="stylesheet" href="../sttylo.css">
+</head>
+<body>
+    <nav class="b">
+        <div class="identidad">
+            <img src="../img/Salesiano.png" class="logo_panel" alt="Logo">
+            <div id="reloj">00:00:00</div>
+        </div>
+
+        <div class="secciones">
+            <a href="../Untitled-1.html">Inicio</a>
+
+            <div class="dropdown-container">
+                <a href="#Registros">Registros ▾</a>
+                <div class="Menu_desplegable">
+                    <a href="Profe.html">Profesores</a>
+                    <a href="cursos.html">Cursos</a>
+                    <a href="https://ipidbosco.ses.edu.do/v1/" target="_blank">Politécnico</a>
+                    <a href="Talleres.html">Talleres</a>
+                </div>
+            </div>
+
+            <div class="dropdown-container">
+                <a href="#alumnos">Alumno ▾</a>
+                <div class="Menu_desplegable">
+                    <a href="Alumno.html">Lista de Alumnos</a>
+                </div>
+            </div>
+
+            <a href="#contac" class="cont">Contacto</a>
+        </div>
+    </nav>
+
+    <script>
+        function actualizarReloj() {
+            const ahora = new Date();
+            const hora = String(ahora.getHours()).padStart(2, '0');
+            const minutos = String(ahora.getMinutes()).padStart(2, '0');
+            const segundos = String(ahora.getSeconds()).padStart(2, '0');
+            document.getElementById("reloj").textContent = `${hora}:${minutos}:${segundos}`;
+        }
+        actualizarReloj();
+        setInterval(actualizarReloj, 1000);
+    </script>
+
+    <section class="seccion-tabla" id="profesores">
+        <table style="background-color: white;">
+            <caption class="caption_alumno" style="background-color: green;">Registro de Profesores</caption>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Especialidad</th>
+                <th>Materia</th>
+                <th>Teléfono</th>
+                <th>Correo</th>
+                <th>Tanda</th>
+            </tr>
+            <tr><td>101</td><td>Roberto Soto</td><td>Ingeniero</td><td>Informática</td><td>829-111-1111</td><td>rsoto@email.com</td><td>Matutina</td></tr>
+            <tr><td>102</td><td>Carmen Espinal</td><td>Licenciada</td><td>Matemáticas</td><td>829-222-2222</td><td>cespinal@email.com</td><td>Vespertina</td></tr>
+            <tr><td>103</td><td>Marcos Peña</td><td>Profesor</td><td>Física</td><td>829-333-3333</td><td>mpena@email.com</td><td>Matutina</td></tr>
+            <tr><td>104</td><td>Rosa Abreu</td><td>Licenciada</td><td>Lengua Española</td><td>829-444-4444</td><td>rabreu@email.com</td><td>Vespertina</td></tr>
+            <tr><td>105</td><td>David Polanco</td><td>Ingeniero</td><td>Redes</td><td>829-555-5555</td><td>dpolanco@email.com</td><td>Matutina</td></tr>
+            <tr><td>106</td><td>Julia Tavárez</td><td>Licenciada</td><td>Contabilidad</td><td>829-666-6666</td><td>jtavarez@email.com</td><td>Vespertina</td></tr>
+            <tr><td>107</td><td>Francisco Peralta</td><td>Profesor</td><td>Educación Física</td><td>829-777-7777</td><td>fperalta@email.com</td><td>Matutina</td></tr>
+            <tr><td>108</td><td>Patricia Jiménez</td><td>Licenciada</td><td>Inglés</td><td>829-888-8888</td><td>pjimenez@email.com</td><td>Vespertina</td></tr>
+            <tr><td>109</td><td>Gabriel Cruz</td><td>Ingeniero</td><td>Base de Datos</td><td>829-999-9999</td><td>gcruz@email.com</td><td>Matutina</td></tr>
+            <tr><td>110</td><td>Laura Heredia</td><td>Licenciada</td><td>Sociales</td><td>829-000-0000</td><td>lheredia@email.com</td><td>Vespertina</td></tr>
+        </table>
+    </section>
+
+    <footer id="contac">
+        <h3>&copy; Todos los derechos reservados a Michael Joseph</h3>
+        <h3>2026-2027</h3>
+        <h3>Ipidboscon</h3>
+        <a href="https://mail.google.com/mail/u/0/" target="_blank">
+            <img src="../img/Correo.png" class="Ct" alt="Correo">
+        </a>
+        <a href="tel:+8494393532">
+            <img src="../img/Telefono.png" class="Ct" alt="Teléfono">
+        </a>
+        <a href="https://wa.me/8494393532" target="_blank">
+            <img src="../img/WhatsApp_icon.png" class="Ct" alt="WhatsApp">
+        </a>
+        <a href="https://www.youtube.com/@YeffryJoseph-d2i?sub_confirmation=1" target="_blank">
+            <img src="../img/Yutube.webp" class="Ct" alt="YouTube">
+        </a>
+        <a href="https://x.com/intent/post?text=@tobi1818w" target="_blank">
+            <img src="../img/Twiter.png" class="Ct" alt="Twitter">
+        </a>
+    </footer>
+</body>
+</html>

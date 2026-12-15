@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web - IPIDBOSCO</title>
+    <link rel="stylesheet" href="sttylo.css">
+</head>
+<body>
+
+<nav class="b">
+    <div class="identidad">
+        <img src="img/Salesiano.png" class="logo_panel" alt="Logo Salesiano">
+        <div id="reloj">00:00:00</div>
+    </div>
+
+    <div class="buscador-wrapper">
+        <div class="buscador-container">
+            <input type="text" id="buscador" placeholder="Buscar enlace..." onkeyup="filtrarEnlaces()">
+        </div>
+        <div class="links-container" id="listaEnlaces">
+            <a href="Untitled-1.html">Inicio</a>
+            <a href="Paginas/Alumno.html">Registros de Alumnos</a>
+            <a href="Paginas/Talleres.html">Talleres</a>
+            <a href="Paginas/galeria.htm">Galería</a>
+            <a href="#contac">Contactos</a>
+        </div>
+    </div>
+<button class="btn-abrir" onclick="toggleSidebar()">☰ Menú</button>
+
+<aside id="sidebar" class="sidebar">
+    <div class="sidebar-header">
+        <img src="img/Salesiano.png" class="logo_panel" alt="Logo Salesiano">
+        <button class="btn-cerrar" onclick="toggleSidebar()">✕</button>
+    </div>
+
+    <div id="reloj" >00:00:00</div>
+
+    <ul class="sidebar-menu">
+        <li><a href="Untitled-1.html">Inicio</a></li>
+
+        <li class="submenu-item">
+            <a href="javascript:void(0)" onclick="toggleSubmenu('sub-registros', this)">
+                Registros <span class="flecha">▾</span>
+            </a>
+            <ul id="sub-registros" class="submenu">
+                <li><a href="Paginas/Profe.html">Profesores</a></li>
+                <li><a href="Paginas/cursos.html">Cursos</a></li>
+                <li><a href="https://ipidbosco.ses.edu.do/v1/" target="_blank">Politécnico</a></li>
+                <li><a href="Paginas/Talleres.html">Talleres</a></li>
+            </ul>
+        </li>
+
+        <li class="submenu-item">
+            <a href="javascript:void(0)" onclick="toggleSubmenu('sub-alumnos', this)">
+                Alumno <span class="flecha">▾</span>
+            </a>
+            <ul id="sub-alumnos" class="submenu">
+                <li><a href="Paginas/Alumno.html">Lista de Alumnos</a></li>
+            </ul>
+        </li>
+
+        <li><a href="Paginas/galeria.htm">Galería</a></li>
+        <li><a href="#contac" onclick="toggleSidebar()">Contacto</a></li>
+    </ul>
+</aside>
+
+<!-- Fondo oscuro al abrir el menú (opcional, cierra al hacer clic afuera) -->
+<div id="overlay" class="overlay" onclick="toggleSidebar()"></div>
+    <div class="secciones">
+        <a href="Untitled-1.html">Inicio</a>
+
+        <div class="dropdown-container">
+            <a href="#Registros">Registros ▾</a>
+            <div class="Menu_desplegable">
+                <a href="Paginas/Profe.html">Profesores</a>
+                <a href="Paginas/cursos.html">Cursos</a>
+                <a href="https://ipidbosco.ses.edu.do/v1/" target="_blank">Plataforma del Politécnico</a>
+                <a href="Paginas/Talleres.html">Talleres</a>
+            </div>
+        </div>
+
+        <div class="dropdown-container">
+            <a href="#alumnos">Alumno ▾</a>
+            <div class="Menu_desplegable">
+                <a href="Paginas/Alumno.html">Lista de Alumnos</a>
+            </div>
+        </div>
+
+        <button id="btnTema" onclick="cambiarTema()">Modo Pastel</button>
+        <a href="#contac" class="cont">Contacto</a>
+    </div>
+</nav>
+
+<script>
+function filtrarEnlaces() {
+    let input = document.getElementById('buscador').value.toLowerCase();
+    let contenedor = document.getElementById('listaEnlaces');
+    let enlaces = contenedor.getElementsByTagName('a');
+    
+    if (input.trim() === "") {
+        contenedor.style.display = "none";
+        return;
+    }
+
+    let encontrado = false;
+    for (let i = 0; i < enlaces.length; i++) {
+        let textoEnlace = enlaces[i].textContent.toLowerCase();
+        if (textoEnlace.includes(input)) {
+            enlaces[i].style.display = "";
+            encontrado = true;
+        } else {
+            enlaces[i].style.display = "none";
+        }
+    }
+    contenedor.style.display = encontrado ? "flex" : "none";
+}
+
+function cambiarTema() {
+    document.body.classList.toggle('pastel');
+    const boton = document.getElementById('btnTema');
+    boton.textContent = document.body.classList.contains('pastel') ? "Modo Oscuro" : "Modo Pastel";
+}
+
+function actualizarReloj() {
+    const ahora = new Date();
+    const hora = String(ahora.getHours()).padStart(2, '0');
+    const minutos = String(ahora.getMinutes()).padStart(2, '0');
+    const segundos = String(ahora.getSeconds()).padStart(2, '0');
+    document.getElementById("reloj").textContent = `${hora}:${minutos}:${segundos}`;
+}
+actualizarReloj();
+setInterval(actualizarReloj, 1000);
+</script>
+
+<header>
+    <img src="img/Salesiano.png" alt="Logo Salesiano" class="logo">
+    <img src="img/Ipibosco.png" class="logo" alt="Logo IPIDBOSCO">
+</header>
+
+<div class="P">
+    <h2>"INFORMÁTICA Y COMUNICACIONES: La nueva tendencia en el hábito laboral en la humanidad"</h2>
+</div>
+
+<section class="alumnos">
+    <table>
+        <caption class="caption_alumno">
+            <img src="img/ChatGPT Image 29 sept 2026, 02_17_35 p.m..png" class="foto" alt="Wilmer">
+        </caption>
+        <tr class="nombre"><th>WILMER</th></tr>
+        <tr><td>Edad: 15</td></tr>
+        <tr><td>Curso: 4to de DDAAI</td></tr>
+        <tr><td>Materia: Informática</td></tr>
+        <tr><td>Teléfono: 809-216-1810</td></tr>
+        <tr><td>Dirección: Los Multy de Pekín</td></tr>
+    </table>
+
+    <table>
+        <caption class="caption_alumno">
+            <img src="img/WhatsApp Image 2026-09-28 at 11.54.59 AM.jpeg" class="foto" alt="Michael">
+        </caption>
+        <tr class="nombre"><th>MICHAEL</th></tr>
+        <tr><td>Edad: 15</td></tr>
+        <tr><td>Curso: 4to de DDAAI</td></tr>
+        <tr><td>Materia: Informática</td></tr>
+        <tr><td>Teléfono: 849-439-3532</td></tr>
+        <tr><td>Dirección: Los Hoyos</td></tr>
+    </table>
+
+    <table>
+        <caption class="caption_alumno">
+            <img src="img/WhatsApp Image 2026-10-05 at 10.02.52 AM.jpeg" class="foto" alt="Darwin">
+        </caption>
+        <tr class="nombre"><th>DARWIN</th></tr>
+        <tr><td>Edad: 16</td></tr>
+        <tr><td>Curso: 4to de DDAAI</td></tr>
+        <tr><td>Materia: Informática</td></tr>
+        <tr><td>Teléfono: 809-216-1810</td></tr>
+        <tr><td>Dirección: Neibaje</td></tr>
+    </table>
+</section>
+
+<section class="secc">
+    <a href="Paginas/galeria.htm">
+        <button>Galería</button>
+    </a>
+</section>
+
+<hr>
+
+<footer id="contac">
+    <h3>&copy; Todos los derechos reservados a Michael Joseph</h3>
+    <h3>2026-2027</h3>
+    <h3>IPIDBOSCO</h3>
+    
+    <a href="https://mail.google.com/mail/u/0/" target="_blank" title="Correo">
+        <img src="img/Correo.png" class="Ct" alt="Correo">
+    </a>
+    <a href="tel:+8494393532" title="Llamar">
+        <img src="img/Telefono.png" class="Ct" alt="Teléfono">
+    </a>
+    <a href="https://wa.me/8494393532" target="_blank" title="WhatsApp">
+        <img src="img/WhatsApp_icon.png" class="Ct" alt="WhatsApp">
+    </a>
+    <a href="https://www.youtube.com/@YeffryJoseph-d2i" target="_blank" title="YouTube">
+        <img src="img/Yutube.webp" class="Ct" alt="YouTube">
+    </a>
+    <a href="https://x.com/intent/post?text=@tobi1818w" target="_blank" title="X/Twitter">
+        <img src="img/Twiter.png" class="Ct" alt="X">
+    </a>
+</footer>
+<script>
+    // Abrir y cerrar la barra lateral
+    function toggleSidebar() {
+        document.getElementById("sidebar").classList.toggle("activa");
+        document.getElementById("overlay").classList.toggle("activo");
+    }
+
+    // Abrir y cerrar los submenús (Registros / Alumno)
+    function toggleSubmenu(idSubmenu, elementoEnlace) {
+        const submenu = document.getElementById(idSubmenu);
+        const flecha = elementoEnlace.querySelector(".flecha");
+        
+        submenu.classList.toggle("abierto");
+        flecha.classList.toggle("rotar");
+    }
+
+    // Reloj en tiempo real
+    function actualizarReloj() {
+        const ahora = new Date();
+        const hora = String(ahora.getHours()).padStart(2, '0');
+        const minutos = String(ahora.getMinutes()).padStart(2, '0');
+        const segundos = String(ahora.getSeconds()).padStart(2, '0');
+        document.getElementById("reloj").textContent = `${hora}:${minutos}:${segundos}`;
+    }
+    actualizarReloj();
+    setInterval(actualizarReloj, 1000);
+</script>
+</body>
+</html>

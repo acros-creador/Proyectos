@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cursos</title>
+    <link rel="stylesheet" href="../sttylo.css">
+</head>
+<body>
+    <nav class="b">
+        <div class="identidad">
+            <img src="../img/Salesiano.png" class="logo_panel" alt="Logo">
+            <div id="reloj">00:00:00</div>
+        </div>
+
+        <div class="secciones">
+            <a href="../Untitled-1.html">Inicio</a>
+
+            <div class="dropdown-container">
+                <a href="#Registros">Registros ▾</a>
+                <div class="Menu_desplegable">
+                    <a href="Profe.html">Profesores</a>
+                    <a href="cursos.html">Cursos</a>
+                    <a href="https://ipidbosco.ses.edu.do/v1/" target="_blank">Politécnico</a>
+                    <a href="Talleres.html">Talleres</a>
+                </div>
+            </div>
+
+            <div class="dropdown-container">
+                <a href="#alumnos">Alumno ▾</a>
+                <div class="Menu_desplegable">
+                    <a href="Alumno.html">Lista de Alumnos</a>
+                </div>
+            </div>
+
+            <a href="#contac" class="cont">Contacto</a>
+        </div>
+    </nav>
+
+    <script>
+        function actualizarReloj() {
+            const ahora = new Date();
+            const hora = String(ahora.getHours()).padStart(2, '0');
+            const minutos = String(ahora.getMinutes()).padStart(2, '0');
+            const segundos = String(ahora.getSeconds()).padStart(2, '0');
+            document.getElementById("reloj").textContent = `${hora}:${minutos}:${segundos}`;
+        }
+        actualizarReloj();
+        setInterval(actualizarReloj, 1000);
+    </script>
+
+    <section class="seccion-tabla" id="padres">
+        <table style="background-color: white;">
+            <caption class="caption_alumno" style="background-color: purple;">Registro de Cursos</caption>
+            <tr>
+                <th>ID</th>
+                <th>Nombre del Curso</th>
+                <th>Área / Modalidad</th>
+                <th>Grado</th>
+                <th>Aula</th>
+                <th>Cupos</th>
+                <th>Turno</th>
+            </tr>
+            <tr><td>501</td><td>4to de DDAAI</td><td>Técnico Profesional</td><td>4to</td><td>Aula 101</td><td>30</td><td>Matutino</td></tr>
+            <tr><td>502</td><td>5to de Contabilidad</td><td>Técnico Profesional</td><td>5to</td><td>Aula 102</td><td>25</td><td>Vespertino</td></tr>
+            <tr><td>503</td><td>6to de Electrónica</td><td>Técnico Profesional</td><td>6to</td><td>Aula 103</td><td>28</td><td>Matutino</td></tr>
+            <tr><td>504</td><td>1ro de Secundaria</td><td>General</td><td>1ro</td><td>Aula 201</td><td>35</td><td>Matutino</td></tr>
+            <tr><td>505</td><td>2do de Secundaria</td><td>General</td><td>2do</td><td>Aula 202</td><td>35</td><td>Vespertino</td></tr>
+            <tr><td>506</td><td>3ro de Secundaria</td><td>General</td><td>3ro</td><td>Aula 203</td><td>35</td><td>Matutino</td></tr>
+            <tr><td>507</td><td>4to de Mercadeo</td><td>Técnico Profesional</td><td>4to</td><td>Aula 104</td><td>30</td><td>Vespertino</td></tr>
+            <tr><td>508</td><td>5to de Enfermería</td><td>Técnico Profesional</td><td>5to</td><td>Aula 105</td><td>25</td><td>Matutino</td></tr>
+            <tr><td>509</td><td>6to de Diseño Web</td><td>Técnico Profesional</td><td>6to</td><td>Aula 106</td><td>20</td><td>Vespertino</td></tr>
+            <tr><td>510</td><td>Mantenimiento de Redes</td><td>Técnico Profesional</td><td>6to</td><td>Aula 107</td><td>22</td><td>Matutino</td></tr>
+        </table>
+    </section>
+
+    <footer id="contac">
+        <h3>&copy; Todos los derechos reservados a Michael Joseph</h3>
+        <h3>2026-2027</h3>
+        <h3>Ipidboscon</h3>
+        <a href="https://mail.google.com/mail/u/0/" target="_blank">
+            <img src="../img/Correo.png" class="Ct" alt="Correo">
+        </a>
+        <a href="tel:+8494393532">
+            <img src="../img/Telefono.png" class="Ct" alt="Teléfono">
+        </a>
+        <a href="https://wa.me/8494393532" target="_blank">
+            <img src="../img/WhatsApp_icon.png" class="Ct" alt="WhatsApp">
+        </a>
+        <a href="https://www.youtube.com/@YeffryJoseph-d2i?sub_confirmation=1" target="_blank">
+            <img src="../img/Yutube.webp" class="Ct" alt="YouTube">
+        </a>
+        <a href="https://x.com/intent/post?text=@tobi1818w" target="_blank">
+            <img src="../img/Twiter.png" class="Ct" alt="Twitter">
+        </a>
+    </footer>
+</body>
+</html>

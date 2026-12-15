@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mi primera página web</title>
+       <link rel="stylesheet" href="C:\Users\JM\Desktop\Pagina web\Wimi\style.css">
+    </head>
+    <body id="inicio">
+
+        <button id="btnAbrir" class="btn-abrir-menu" onclick="abrirPanel()">Menú</button>
+
+        <div id="panelFlotante" class="panel-flotante">
+            <div class="caja-interna">
+                <a href="#inicio" class="btn-imagen-logo" title="Ir arriba">
+                    <img src="C:\Users\JM\Desktop\Pagina web\Michael\img\Ipibosco.png" alt="Logo">
+                </a>
+            </div>
+
+            <div class="caja-reloj">
+                <span id="reloj">Cargando...</span>
+            </div>
+
+            <div class="caja-interna">
+                <h3>INICIO</h3>
+                <a href="#inicio" class="btn-inicio">Inicio</a>
+            </div>
+
+            <div class="caja-interna">
+                <h3>REGISTRO</h3>
+                <select onchange="if (this.value) { if(this.value.startsWith('http')) { window.open(this.value, '_blank'); } else { window.location.href = this.value; } }">
+                    <option value="">Seleccione...</option>
+                    <option value="#profesor">Profesor</option>
+                    <option value="https://ipidbosco.ses.edu.do/lg/">Politécnico</option>
+                </select>
+            </div>
+
+            <div class="caja-interna">
+                <h3>ALUMNO</h3>
+                <select onchange="if (this.value) window.location.href = this.value;">
+                    <option value="">Lista alumno...</option>
+                    <option value="#alumno">Ver Lista de Alumnos</option>
+                </select>
+            </div>
+
+            <div class="caja-interna">
+                <h3>CONTACTO</h3>
+                <a href="#contacto" class="btn-contacto">Contacto</a>
+            </div>
+
+            <div>
+                <button class="btn-cerrar" onclick="cerrarPanel()">✖</button>
+            </div>
+        </div>
+     
+        <header>
+            <h1>GRUPO DE INCO AÑO 2026-2027</h1> 
+            <img class="loo" src="C:\Users\JM\Desktop\Pagina web\Michael\img\Ipibosco.png">
+            <img class="loo" src="C:\Users\JM\Desktop\Pagina web\Michael\img\Salesiano.png" alt="Logo 2">
+            <h2>Informatica y Comunicaciones la nueva tendencia en el ambito laboral de la humanidad</h2>
+        </header>
+
+        <main>
+            <table id="alumno-michael">
+                <caption>
+                    <img src="C:\Users\JM\Desktop\Pagina web\Michael\img\WhatsApp Image 2026-09-28 at 11.54.59 AM.jpeg" alt="Michael" class="foto">
+                    <h2></h2>
+                </caption>
+                <tr><td>Nombre: Michael</td></tr>
+                <tr><td>Apellido: Joseph</td></tr>
+                <tr><td>Edad: 15</td></tr>
+                <tr><td>Dirección: Los Hoyos</td></tr>
+                <tr><td>Curso: DDAI</td></tr>
+                <tr><td>Número: 849-439-3532</td></tr>
+            </table>
+
+            <table id="alumno-wilmel">
+                <caption>
+                    <img src="C:\Users\JM\Desktop\Pagina web\Michael\img\ChatGPT Image 29 sept 2026, 02_17_35 p.m..png"  class="foto" alt="Wilmel">
+                    <h2></h2>
+                </caption>
+                <tr><td>Nombre: Wilmel</td></tr>
+                <tr><td>Apellido: Matta</td></tr>
+                <tr><td>Edad: 15</td></tr>
+                <tr><td>Direccion: Los multis de pekin</td></tr>
+                <tr><td>Curso: DDAI</td></tr>
+                <tr><td>Número: 809-216-1810</td></tr>
+            </table>
+
+            <table id="alumno-dawin">
+                <caption>
+                    <img src="C:\Users\JM\Desktop\Pagina web\Michael\img\WhatsApp Image 2026-10-05 at 10.02.52 AM.jpeg" alt="Dawin" class="foto">
+                    <h2></h2>
+                </caption>
+                <tr><td>Nombre: Dawin</td></tr>
+                <tr><td>Apellido: Fernandez</td></tr>
+                <tr><td>Edad: 16</td></tr>
+                <tr><td>Direccion: Nibaje</td></tr>
+                <tr><td>Curso: DDAI</td></tr>
+                <tr><td>Número: 829-301-4517</td></tr>
+            </table>        
+           
+    
+        </main>
+        <main class="u">
+         <table id="profesor">
+    <caption>Tabla de profesores</caption>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Edad</th>
+            <th>Especialidad</th>
+            <th>Teléfono</th>
+            <th>Correo</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>1</td><td>Carlos</td><td>Ramírez</td><td>38</td><td>Informática</td><td>809-555-1001</td><td>carlos@example.com</td></tr>
+        <tr><td>2</td><td>María</td><td>Gómez</td><td>42</td><td>Matemáticas</td><td>809-555-1002</td><td>maria@example.com</td></tr>
+        <tr><td>3</td><td>José</td><td>Pérez</td><td>35</td><td>Español</td><td>809-555-1003</td><td>jose@example.com</td></tr>
+        <tr><td>4</td><td>Ana</td><td>Martínez</td><td>45</td><td>Ciencias</td><td>809-555-1004</td><td>ana@example.com</td></tr>
+        <tr><td>5</td><td>Luis</td><td>Fernández</td><td>39</td><td>Inglés</td><td>809-555-1005</td><td>luis@example.com</td></tr>
+        <tr><td>6</td><td>Rosa</td><td>Castillo</td><td>31</td><td>Contabilidad</td><td>809-555-1006</td><td>rosa@example.com</td></tr>
+        <tr><td>7</td><td>Pedro</td><td>Santos</td><td>50</td><td>Historia</td><td>809-555-1007</td><td>pedro@example.com</td></tr>
+        <tr><td>8</td><td>Laura</td><td>Reyes</td><td>34</td><td>Electrónica</td><td>809-555-1008</td><td>laura@example.com</td></tr>
+        <tr><td>9</td><td>Miguel</td><td>Torres</td><td>41</td><td>Educación Física</td><td>809-555-1009</td><td>miguel@example.com</td></tr>
+        <tr><td>10</td><td>Sofía</td><td>Vargas</td><td>37</td><td>Redes</td><td>809-555-1010</td><td>sofia@example.com</td></tr>
+    </tbody>
+</table>
+<table id="alumno">
+    <caption>Tabla de alumnos</caption>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Edad</th>
+            <th>Curso</th>
+            <th>Matrícula</th>
+            <th>Promedio</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>1</td><td>Daniel</td><td>Joseph</td><td>15</td><td>3ro DDAI</td><td>2026001</td><td>88</td></tr>
+        <tr><td>2</td><td>Kevin</td><td>Morales</td><td>16</td><td>3ro DDAI</td><td>2026002</td><td>91</td></tr>
+        <tr><td>3</td><td>Isabel</td><td>García</td><td>15</td><td>3ro DDAI</td><td>2026003</td><td>95</td></tr>
+        <tr><td>4</td><td>Andrés</td><td>Peña</td><td>16</td><td>3ro DDAI</td><td>2026004</td><td>79</td></tr>
+        <tr><td>5</td><td>Camila</td><td>Rodríguez</td><td>15</td><td>3ro DDAI</td><td>2026005</td><td>87</td></tr>
+        <tr><td>6</td><td>David</td><td>Martínez</td><td>16</td><td>3ro DDAI</td><td>2026006</td><td>92</td></tr>
+        <tr><td>7</td><td>Elena</td><td>Jiménez</td><td>15</td><td>3ro DDAI</td><td>2026007</td><td>84</td></tr>
+        <tr><td>8</td><td>Samuel</td><td>Torres</td><td>16</td><td>3ro DDAI</td><td>2026008</td><td>90</td></tr>
+        <tr><td>9</td><td>Gabriela</td><td>Vásquez</td><td>15</td><td>3ro DDAI</td><td>2026009</td><td>96</td></tr>
+        <tr><td>10</td><td>Adrián</td><td>Castillo</td><td>16</td><td>3ro DDAI</td><td>2026010</td><td>81</td></tr>
+    </tbody>
+</table>
+
+<!-- TABLA DE TALLERES -->
+<table id="taller">
+    <caption>Tabla de talleres</caption>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Especialidad</th>
+            <th>Encargado</th>
+            <th>Capacidad</th>
+            <th>Ubicación</th>
+            <th>Horario</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>1</td><td>Informática</td><td>Software</td><td>Carlos Ramírez</td><td>25</td><td>Edificio A</td><td>8:00 AM</td></tr>
+        <tr><td>2</td><td>Electrónica</td><td>Circuitos</td><td>Laura Reyes</td><td>20</td><td>Edificio B</td><td>9:00 AM</td></tr>
+        <tr><td>3</td><td>Electricidad</td><td>Instalaciones</td><td>Pedro Santos</td><td>22</td><td>Edificio C</td><td>10:00 AM</td></tr>
+        <tr><td>4</td><td>Contabilidad</td><td>Finanzas</td><td>Rosa Castillo</td><td>30</td><td>Edificio A</td><td>11:00 AM</td></tr>
+        <tr><td>5</td><td>Redes</td><td>Conectividad</td><td>Sofía Vargas</td><td>18</td><td>Edificio D</td><td>1:00 PM</td></tr>
+        <tr><td>6</td><td>Mecánica</td><td>Motores</td><td>Miguel Torres</td><td>24</td><td>Edificio E</td><td>2:00 PM</td></tr>
+        <tr><td>7</td><td>Diseño</td><td>Diseño gráfico</td><td>Ana Martínez</td><td>20</td><td>Edificio B</td><td>8:30 AM</td></tr>
+        <tr><td>8</td><td>Programación</td><td>Desarrollo web</td><td>María Gómez</td><td>28</td><td>Edificio D</td><td>9:30 AM</td></tr>
+        <tr><td>9</td><td>Refrigeración</td><td>Climatización</td><td>Luis Fernández</td><td>16</td><td>Edificio C</td><td>1:30 PM</td></tr>
+        <tr><td>10</td><td>Soldadura</td><td>Metalurgia</td><td>José Pérez</td><td>15</td><td>Edificio E</td><td>2:30 PM</td></tr>
+    </tbody>
+</table></main >
+        <footer id="contacto">
+            <div style="background-color: #2d88b6; color: white; padding: 25px; border-radius: 10px; margin: 20px auto; max-width: 600px; text-align: center;">
+                <a href="tel:8092161810" style="color: white;">Teléfono</a> |
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=wilmelmatta5@gmail.com&su=Asunto&body=Cuerpo%20del%20mensaje" target="_blank" style="color: white;">Enviar correo</a>
+                
+                <h4>Ubicación</h4>
+                <p>Instituto Politécnico Industrial Don Bosco</p>
+                <p>Carretera La Ceibita 40, Santiago de los Caballeros</p>
+                <a href="https://maps.google.com/?cid=8362251782257176479" target="_blank" style="color: white;">Ver en el mapa</a><br>
+                <a href="https://www.youtube.com/@ParatodosMatta" target="_blank" style="color: white;">Visita mi canal de YouTube</a><br>
+                <a href="https://x.com/@tobi1818w" target="_blank" style="color: white;">Mi cuenta de Twitter</a><br>
+                <a href="https://wa.me/8092161810?text=Hola,%20vengo%20desdes%20tu%20pagina%20web" target="_blank" style="color: white;">Escríbeme por WhatsApp</a>
+            </div>
+        </footer>
+
+        <script>
+            function cerrarPanel() {
+                document.getElementById('panelFlotante').style.display = 'none';
+                document.getElementById('btnAbrir').style.display = 'block';
+            }
+
+            function abrirPanel() {
+                document.getElementById('panelFlotante').style.display = 'flex';
+                document.getElementById('btnAbrir').style.display = 'none';
+            }
+
+            function actualizarHora() {
+                const ahora = new Date();
+                let horas = ahora.getHours();
+                let minutos = ahora.getMinutes();
+                let segundos = ahora.getSeconds();
+                const ampm = horas >= 12 ? 'PM' : 'AM';
+
+                horas = horas % 12;
+                horas = horas ? horas : 12;
+                minutos = minutos < 10 ? '0' + minutos : minutos;
+                segundos = segundos < 10 ? '0' + segundos : segundos;
+
+                const horaString = horas + ':' + minutos + ':' + segundos + ' ' + ampm;
+                const elementoReloj = document.getElementById('reloj');
+                if (elementoReloj) {
+                    elementoReloj.textContent = horaString;
+                }
+            }
+
+            setInterval(actualizarHora, 1000);
+            actualizarHora();
+        </script>
+    </body>
+</html>

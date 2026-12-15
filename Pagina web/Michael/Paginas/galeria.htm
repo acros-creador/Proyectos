@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería - Mi página web</title>
+    <link rel="stylesheet" href="../sttylo.css">
+</head>
+<body>
+    <nav class="b">
+        <div class="identidad">
+            <img src="../img/Salesiano.png" class="logo_panel" alt="Logo">
+            <div id="reloj">00:00:00</div>
+        </div>
+
+        <div class="secciones">
+            <a href="../Untitled-1.html">Inicio</a>
+
+            <div class="dropdown-container">
+                <a href="#Registros">Registros ▾</a>
+                <div class="Menu_desplegable">
+                    <a href="Profe.html">Profesores</a>
+                    <a href="cursos.html">Cursos</a>
+                    <a href="https://ipidbosco.ses.edu.do/v1/" target="_blank">Politécnico</a>
+                    <a href="Talleres.html">Talleres</a>
+                </div>
+            </div>
+
+            <div class="dropdown-container">
+                <a href="#alumnos">Alumno ▾</a>
+                <div class="Menu_desplegable">
+                    <a href="Alumno.html">Lista de Alumnos</a>
+                </div>
+            </div>
+
+            <a href="#contac" class="cont">Contacto</a>
+        </div>
+    </nav>
+
+    <script>
+        function actualizarReloj() {
+            const ahora = new Date();
+            const hora = String(ahora.getHours()).padStart(2, '0');
+            const minutos = String(ahora.getMinutes()).padStart(2, '0');
+            const segundos = String(ahora.getSeconds()).padStart(2, '0');
+            document.getElementById("reloj").textContent = `${hora}:${minutos}:${segundos}`;
+        }
+        actualizarReloj();
+        setInterval(actualizarReloj, 1000);
+        
+        function ampliar(imagen) {
+            document.getElementById("fotoGrande").src = imagen.src;
+            document.getElementById("fondo").classList.add("visible");
+        }
+
+        function cerrar() {
+            document.getElementById("fondo").classList.remove("visible");
+        }
+    </script>
+
+    <header>
+        <img src="../img/Ipibosco.png" class="logo" alt="Logo IPIDBOSCO">
+        <img src="../img/Salesiano.png" class="logo" alt="Logo Salesiano">
+    </header>
+
+    <main class="galeria">
+        <div><img src="../img/Salesiano.png" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/Ipibosco.png" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/WhatsApp Image 2026-09-28 at 11.54.59 AM.jpeg" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/WhatsApp Image 2026-10-05 at 10.02.52 AM.jpeg" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/ChatGPT Image 29 sept 2026, 02_17_35 p.m..png" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/images (1).jpg" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/images (2).jpg" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/images (3).jpg" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/images (4).jpg" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/images.jpg" class="foto5" onclick="ampliar(this)"></div>
+
+        <div id="fondo" onclick="cerrar()">
+            <img id="fotoGrande" src="" alt="Imagen ampliada">
+        </div>
+    </main>
+    
+    <footer id="contac">
+        <h3>&copy; Todos los derechos reservados a Michael Joseph</h3>
+        <h3>2026-2027</h3>
+        <h3>Ipidboscon</h3>
+        <a href="https://mail.google.com/mail/u/0/" target="_blank">
+            <img src="../img/Correo.png" class="Ct" alt="Correo">
+        </a>
+        <a href="tel:+8494393532">
+            <img src="../img/Telefono.png" class="Ct" alt="Teléfono">
+        </a>
+        <a href="https://wa.me/8494393532" target="_blank">
+            <img src="../img/WhatsApp_icon.png" class="Ct" alt="WhatsApp">
+        </a>
+        <a href="https://www.youtube.com/@YeffryJoseph-d2i?sub_confirmation=1" target="_blank">
+            <img src="../img/Yutube.webp" class="Ct" alt="YouTube">
+        </a>
+        <a href="https://x.com/intent/post?text=@tobi1818w" target="_blank">
+            <img src="../img/Twiter.png" class="Ct" alt="Twitter">
+        </a>
+    </footer>
+</body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería - Mi página web</title>
+    <link rel="stylesheet" href="../sttylo.css">
+</head>
+<body>
+    <nav class="b">
+        <div class="identidad">
+            <img src="../img/Salesiano.png" class="logo_panel" alt="Logo">
+            <div id="reloj">00:00:00</div>
+        </div>
+
+        <div class="secciones">
+            <a href="../Untitled-1.html">Inicio</a>
+
+            <div class="dropdown-container">
+                <a href="#Registros">Registros ▾</a>
+                <div class="Menu_desplegable">
+                    <a href="Profe.html">Profesores</a>
+                    <a href="cursos.html">Cursos</a>
+                    <a href="https://ipidbosco.ses.edu.do/v1/" target="_blank">Politécnico</a>
+                    <a href="Talleres.html">Talleres</a>
+                </div>
+            </div>
+
+            <div class="dropdown-container">
+                <a href="#alumnos">Alumno ▾</a>
+                <div class="Menu_desplegable">
+                    <a href="Alumno.html">Lista de Alumnos</a>
+                </div>
+            </div>
+
+            <a href="#contac" class="cont">Contacto</a>
+        </div>
+    </nav>
+
+    <script>
+        function actualizarReloj() {
+            const ahora = new Date();
+            const hora = String(ahora.getHours()).padStart(2, '0');
+            const minutos = String(ahora.getMinutes()).padStart(2, '0');
+            const segundos = String(ahora.getSeconds()).padStart(2, '0');
+            document.getElementById("reloj").textContent = `${hora}:${minutos}:${segundos}`;
+        }
+        actualizarReloj();
+        setInterval(actualizarReloj, 1000);
+        
+        function ampliar(imagen) {
+            document.getElementById("fotoGrande").src = imagen.src;
+            document.getElementById("fondo").classList.add("visible");
+        }
+
+        function cerrar() {
+            document.getElementById("fondo").classList.remove("visible");
+        }
+    </script>
+
+    <header>
+        <img src="../img/Ipibosco.png" class="logo" alt="Logo IPIDBOSCO">
+        <img src="../img/Salesiano.png" class="logo" alt="Logo Salesiano">
+    </header>
+
+    <main class="galeria">
+        <div><img src="../img/Salesiano.png" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/Ipibosco.png" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/WhatsApp Image 2026-09-28 at 11.54.59 AM.jpeg" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/WhatsApp Image 2026-10-05 at 10.02.52 AM.jpeg" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/ChatGPT Image 29 sept 2026, 02_17_35 p.m..png" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/images (1).jpg" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/images (2).jpg" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/images (3).jpg" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/images (4).jpg" class="foto5" onclick="ampliar(this)"></div>
+        <div><img src="../img/images.jpg" class="foto5" onclick="ampliar(this)"></div>
+
+        <div id="fondo" onclick="cerrar()">
+            <img id="fotoGrande" src="" alt="Imagen ampliada">
+        </div>
+    </main>
+    
+    <footer id="contac">
+        <h3>&copy; Todos los derechos reservados a Michael Joseph</h3>
+        <h3>2026-2027</h3>
+        <h3>Ipidboscon</h3>
+        <a href="https://mail.google.com/mail/u/0/" target="_blank">
+            <img src="../img/Correo.png" class="Ct" alt="Correo">
+        </a>
+        <a href="tel:+8494393532">
+            <img src="../img/Telefono.png" class="Ct" alt="Teléfono">
+        </a>
+        <a href="https://wa.me/8494393532" target="_blank">
+            <img src="../img/WhatsApp_icon.png" class="Ct" alt="WhatsApp">
+        </a>
+        <a href="https://www.youtube.com/@YeffryJoseph-d2i?sub_confirmation=1" target="_blank">
+            <img src="../img/Yutube.webp" class="Ct" alt="YouTube">
+        </a>
+        <a href="https://x.com/intent/post?text=@tobi1818w" target="_blank">
+            <img src="../img/Twiter.png" class="Ct" alt="Twitter">
+        </a>
+    </footer>
+</body>
+</html>

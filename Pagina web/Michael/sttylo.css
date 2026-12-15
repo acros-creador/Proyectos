@@ -1,0 +1,567 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    text-align: center;
+    margin: 0;
+    padding-top: 80px;
+    background-color: #000;
+    color: #fff;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-family: sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.P {
+    box-shadow: 0 0 15px 2px aqua;
+    border: solid 1px aqua;
+    padding: 20px;
+    margin: 25px auto;
+    border-radius: 15px;
+    max-width: 800px;
+}
+
+.nombre {
+    text-align: center;
+    border: 1px solid #000;
+    margin: 0;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.cont {
+    background-color: #000;
+    border-radius: 5px;
+    box-shadow: 0 0 15px 2px aqua;
+    border: solid 1px aqua;
+    padding: 6px 12px;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.cont:hover {
+    background-color: aqua;
+    color: #000;
+}
+
+
+.logo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin: 10px;
+}
+
+.logo_panel {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.Ct {
+    width: 40px;
+    height: 40px;
+    margin: 0 8px;
+    transition: transform 0.2s ease;
+}
+
+.Ct:hover {
+    transform: scale(1.15);
+}
+
+.foto {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.foto5 {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border: 3px solid blue;
+    border-radius: 8px;
+}
+
+
+table {
+    border-collapse: collapse;
+    margin: 20px;
+    background-color: #000;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+td, th {
+    box-shadow: none;
+    border: 1px solid aqua;
+    padding: 10px 15px;
+    text-align: left;
+    background-color: #000;
+    color: #fff;
+}
+
+th {
+    text-align: center;
+    font-size: 1.1em;
+}
+
+.caption_alumno {
+    box-shadow: 0 0 15px 2px aqua;
+    margin: 0;
+    padding: 10px;
+    border: 1px solid aqua;
+    color: #fff;
+    font-weight: bold;
+    text-align: center;
+    background-color: #0a0a0a;
+}
+
+
+.alumnos {
+    gap: 25px;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.secc, .p {
+    justify-content: center;
+    display: flex;
+    margin: 20px;
+}
+
+hr {
+    margin: 30px auto;
+    background-color: aqua;
+    box-shadow: 0 0 15px 2px aqua;
+    border: solid 1px aqua;
+    max-width: 80%;
+}
+
+header {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.b {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 8px 15px;
+    background-color: #000;
+    border-bottom: 2px solid aqua;
+    z-index: 10000;
+}
+
+.identidad {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.secciones {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+#reloj {
+    color: #000;
+    background-color: aqua;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-family: monospace;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+.dropdown-container {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-container > a {
+    padding: 8px 5px;
+}
+
+.Menu_desplegable {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 160px;
+    padding: 5px 0;
+    margin-top: 5px;
+    background-color: #111;
+    border: 1px solid aqua;
+    border-radius: 5px;
+    z-index: 10001;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0, 255, 255, 0.15);
+}
+
+.dropdown-container:hover .Menu_desplegable {
+    display: flex;
+}
+
+.Menu_desplegable a {
+    display: block;
+    padding: 10px 15px;
+    transition: background-color 0.2s ease;
+}
+
+.Menu_desplegable a:hover {
+    background-color: rgba(0, 255, 255, 0.2);
+    color: aqua;
+}
+
+
+button {
+    background-color: #000;
+    box-shadow: 0 0 12px 2px aqua;
+    border: solid 1px aqua;
+    color: #fff;
+    border-radius: 5px;
+    padding: 6px 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: aqua;
+    color: #000;
+    box-shadow: 0 0 18px 4px aqua;
+}
+
+
+.buscador-wrapper {
+    position: relative;
+    width: 260px;
+    margin: 5px 10px;
+}
+
+.buscador-container {
+    width: 100%;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: 1px solid #00ffff;
+    background-color: #1e1e1e;
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease;
+}
+
+input[type="text"]:focus {
+    border-color: #fff;
+}
+
+.links-container {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    z-index: 99999;
+    background-color: #1e1e1e;
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    box-sizing: border-box;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.8);
+}
+
+.links-container a {
+    color: #00ffff;
+    text-decoration: none;
+    padding: 8px 10px;
+    background-color: #2a2a2a;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.links-container a:hover {
+    background-color: #00ffff;
+    color: #121212;
+}
+
+
+body.pastel {
+    background-color: #BAE1FF;
+    color: #121212;
+}
+
+body.pastel nav.b {
+    background-color: #FFB3BA;
+    border-bottom-color: #FFFFBA;
+}
+
+body.pastel .P,
+body.pastel td,
+body.pastel th,
+body.pastel .caption_alumno,
+body.pastel hr {
+    background-color: #FFFFBA;
+    color: #121212;
+    box-shadow: 0 0 10px 2px #FFB3BA;
+    border-color: #FFB3BA;
+}
+
+body.pastel button {
+    background-color: #BAFFC9;
+    color: #121212;
+    border-color: #BAE1FF;
+    box-shadow: 0 0 10px 2px #BAE1FF;
+}
+
+body.pastel button:hover {
+    background-color: #BAE1FF;
+    box-shadow: 0 0 15px 3px #BAE1FF;
+}
+
+body.pastel #reloj {
+    background-color: #E3C9FF;
+    color: #121212;
+}
+
+body.pastel .cont,
+body.pastel .Menu_desplegable {
+    background-color: #fff;
+    color: #121212;
+    border-color: #FFB3BA;
+    box-shadow: 0 0 10px 2px #FFB3BA;
+}
+
+body.pastel .cont:hover {
+    background-color: #FFB3BA;
+    color: #121212;
+}
+
+body.pastel .Menu_desplegable a:hover {
+    background-color: #FFB3BA;
+    color: #fff;
+}
+
+body.pastel input[type="text"] {
+    background-color: #fff;
+    color: #121212;
+    border-color: #FFB3BA;
+}
+
+body.pastel .links-container {
+    background-color: #fff;
+    border-color: #FFB3BA;
+}
+
+body.pastel .links-container a {
+    background-color: #f0f0f0;
+    color: #FFB3BA;
+}
+
+body.pastel .links-container a:hover {
+    background-color: #FFB3BA;
+    color: #fff;
+}
+
+
+footer {
+    margin-top: 40px;
+    padding: 25px 15px;
+    text-align: center;
+    border-top: 1px solid aqua;
+}
+
+footer h3 {
+    margin-bottom: 15px;
+}
+
+body.pastel footer {
+    border-top-color: #FFB3BA;
+}
+
+.btn-abrir {
+    position: fixed;
+    top: 100px;
+    left: 15px;
+    z-index: 900;
+    background-color:aqua;
+    border-radius: 0 0 12px 2px aqua;
+    color: black;
+    border: none;
+    padding: 10px 15px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.btn-abrir:hover {
+    background-color: black;
+    color: white;
+}
+
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -260px; 
+    width: 260px;
+    height: 100vh;
+    background-color: black;
+    color: white;
+    transition: left 0.3s ease;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.4);
+    overflow-y: auto;
+}
+
+
+.sidebar.activa {
+    left: 0;
+}
+
+
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #334155;
+}
+
+.sidebar-header .logo_panel {
+    width: 45px;
+    height: auto;
+}
+
+.btn-cerrar {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+
+.reloj-sidebar {
+    text-align: center;
+    padding: 10px;
+    background-color: #0f172a;
+    font-family: monospace;
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    color: #e2e8f0;
+    text-decoration: none;
+    border-bottom: 1px solid #334155;
+    transition: background 0.2s;
+}
+
+.sidebar-menu li a:hover {
+    background-color: #334155;
+    color: white;
+}
+
+
+.submenu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #0f172a;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.submenu.abierto {
+    max-height: 300px; /* Altura suficiente para mostrar los enlaces */
+}
+
+.submenu li a {
+    padding-left: 35px;
+    font-size: 14px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.flecha {
+    transition: transform 0.3s ease;
+}
+
+.rotar {
+    transform: rotate(180deg);
+}
+
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 950;
+}
+
+.overlay.activo {
+    display: block;
+}
